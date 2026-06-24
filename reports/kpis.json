@@ -1,0 +1,30 @@
+{
+  "overall_on_time_rate_pct": 82.8,
+  "overall_defect_rate_pct": 2.15,
+  "overall_avg_lead_time_days": 16.5,
+  "total_purchase_spend": 175046771.65,
+  "total_freight_cost": 2336576.98,
+  "supplier_count": 15,
+  "best_supplier": "Lumen Office Supply",
+  "best_supplier_score": 95.6,
+  "worst_supplier": "Monsoon Raw Goods",
+  "worst_supplier_score": 1.8,
+  "top_delay_supplier": "Jade River Chemicals",
+  "top_delay_total_late_days": 329,
+  "products_with_rising_costs": 16,
+  "steepest_cost_increase_product": "Hex Bolt Set HAR-060",
+  "steepest_cost_increase_pct": 14.0,
+  "products_with_chronic_stockouts": 18,
+  "median_inventory_turnover": 17.27,
+  "recommendation_top2_suppliers": [
+    "Lumen Office Supply",
+    "Aurora Components"
+  ],
+  "recommendation_bottom3_suppliers": [
+    "Dongfeng Manufacturing",
+    "Ganges Textiles",
+    "Monsoon Raw Goods"
+  ],
+  "recommendation_orders_shifted": 63,
+  "recommendation_late_deliveries_avoided": 15
+}

@@ -1,0 +1,63 @@
+product_id,first_cost,last_cost,pct_change,product_name,category_name
+60,23.16,26.4,14.0,Hex Bolt Set HAR-060,Hardware
+57,157.15,173.61,10.5,Bracket HAR-057,Hardware
+62,61.36,67.38,9.8,Bracket HAR-062,Hardware
+46,75.12,82.34,9.6,Lubricant CHE-046,Chemicals
+49,169.45,185.32,9.4,Canvas Sheet TEX-049,Textiles
+53,26.22,28.08,7.1,Nylon Roll TEX-053,Textiles
+37,65.62,69.92,6.6,Paper Ream OFF-037,Office Supplies
+18,31.14,33.12,6.3,Copper Wire RAW-018,Raw Materials
+32,129.52,137.43,6.1,Paper Ream OFF-032,Office Supplies
+40,93.95,99.61,6.0,Adhesive Drum CHE-040,Chemicals
+3,208.66,221.06,5.9,Power Unit ELE-003,Electronics
+51,175.56,185.76,5.8,Felt Pad TEX-051,Textiles
+58,91.02,96.19,5.7,Fastener Pack HAR-058,Hardware
+7,181.57,191.6,5.5,Control Board ELE-007,Electronics
+52,90.0,94.95,5.5,Cotton Bolt TEX-052,Textiles
+29,33.31,35.09,5.3,Hydraulic Valve IND-029,Industrial Parts
+13,46.33,48.67,5.0,Corrugated Box PAC-013,Packaging
+41,44.37,46.58,5.0,Lubricant CHE-041,Chemicals
+19,43.92,46.12,5.0,Polymer Resin RAW-019,Raw Materials
+16,69.23,72.51,4.7,Steel Coil RAW-016,Raw Materials
+35,96.15,100.62,4.6,Desk Organizer OFF-035,Office Supplies
+10,114.14,119.22,4.5,Foam Insert PAC-010,Packaging
+26,157.98,165.0,4.4,Drive Belt IND-026,Industrial Parts
+47,91.79,95.7,4.3,Cotton Bolt TEX-047,Textiles
+59,130.52,136.14,4.3,Hinge Set HAR-059,Hardware
+5,85.6,89.1,4.1,Relay Switch ELE-005,Electronics
+43,106.31,110.66,4.1,Coating Compound CHE-043,Chemicals
+34,93.06,96.87,4.1,Pen Box OFF-034,Office Supplies
+8,50.05,52.03,4.0,Corrugated Box PAC-008,Packaging
+39,155.4,160.32,3.2,Cleaning Agent CHE-039,Chemicals
+1,103.88,106.92,2.9,Sensor Module ELE-001,Electronics
+33,60.67,62.37,2.8,Binder Pack OFF-033,Office Supplies
+38,139.81,143.38,2.6,Binder Pack OFF-038,Office Supplies
+31,146.84,150.69,2.6,Printer Toner OFF-031,Office Supplies
+56,43.57,44.68,2.6,Anchor Kit HAR-056,Hardware
+14,15.03,15.35,2.2,Pallet Wrap PAC-014,Packaging
+61,13.02,13.29,2.0,Anchor Kit HAR-061,Hardware
+48,28.34,28.88,1.9,Nylon Roll TEX-048,Textiles
+44,121.18,123.31,1.8,Cleaning Agent CHE-044,Chemicals
+6,183.31,186.44,1.7,Sensor Module ELE-006,Electronics
+17,95.0,96.36,1.4,Aluminum Sheet RAW-017,Raw Materials
+20,98.19,99.54,1.4,Glass Pane RAW-020,Raw Materials
+9,16.72,16.93,1.3,Pallet Wrap PAC-009,Packaging
+42,24.39,24.48,0.4,Solvent CHE-042,Chemicals
+55,76.62,76.69,0.1,Hex Bolt Set HAR-055,Hardware
+23,85.49,85.44,-0.1,Bearing Assembly IND-023,Industrial Parts
+22,203.39,202.28,-0.5,Aluminum Sheet RAW-022,Raw Materials
+54,90.26,89.6,-0.7,Canvas Sheet TEX-054,Textiles
+15,158.71,157.51,-0.8,Foam Insert PAC-015,Packaging
+36,54.68,54.24,-0.8,Printer Toner OFF-036,Office Supplies
+11,78.86,77.99,-1.1,Shipping Label PAC-011,Packaging
+30,154.31,152.34,-1.3,Gear Set IND-030,Industrial Parts
+21,169.34,166.6,-1.6,Steel Coil RAW-021,Raw Materials
+25,47.65,46.7,-2.0,Gear Set IND-025,Industrial Parts
+12,197.48,193.31,-2.1,Stretch Film PAC-012,Packaging
+27,162.57,158.72,-2.4,Coupling IND-027,Industrial Parts
+2,163.6,159.48,-2.5,Control Board ELE-002,Electronics
+24,132.23,126.81,-4.1,Hydraulic Valve IND-024,Industrial Parts
+45,159.89,150.32,-6.0,Adhesive Drum CHE-045,Chemicals
+4,173.8,160.01,-7.9,Display Panel ELE-004,Electronics
+28,98.32,89.46,-9.0,Bearing Assembly IND-028,Industrial Parts
+50,62.48,54.61,-12.6,Polyester Yarn TEX-050,Textiles

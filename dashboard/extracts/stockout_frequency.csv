@@ -1,0 +1,63 @@
+product_id,stockout_rate,product_name,category_name,stockout_rate_pct
+2,0.9285714285714286,Control Board ELE-002,Electronics,92.9
+62,0.9285714285714286,Bracket HAR-062,Hardware,92.9
+46,0.9206349206349206,Lubricant CHE-046,Chemicals,92.1
+44,0.9126984126984127,Cleaning Agent CHE-044,Chemicals,91.3
+32,0.9126984126984127,Paper Ream OFF-032,Office Supplies,91.3
+24,0.9126984126984127,Hydraulic Valve IND-024,Industrial Parts,91.3
+35,0.9126984126984127,Desk Organizer OFF-035,Office Supplies,91.3
+7,0.9047619047619048,Control Board ELE-007,Electronics,90.5
+3,0.8968253968253969,Power Unit ELE-003,Electronics,89.7
+8,0.8968253968253969,Corrugated Box PAC-008,Packaging,89.7
+39,0.8888888888888888,Cleaning Agent CHE-039,Chemicals,88.9
+55,0.8650793650793651,Hex Bolt Set HAR-055,Hardware,86.5
+34,0.8650793650793651,Pen Box OFF-034,Office Supplies,86.5
+13,0.8571428571428571,Corrugated Box PAC-013,Packaging,85.7
+23,0.8333333333333334,Bearing Assembly IND-023,Industrial Parts,83.3
+29,0.8253968253968254,Hydraulic Valve IND-029,Industrial Parts,82.5
+59,0.8174603174603174,Hinge Set HAR-059,Hardware,81.7
+25,0.7936507936507936,Gear Set IND-025,Industrial Parts,79.4
+15,0.0,Foam Insert PAC-015,Packaging,0.0
+16,0.0,Steel Coil RAW-016,Raw Materials,0.0
+17,0.0,Aluminum Sheet RAW-017,Raw Materials,0.0
+10,0.0,Foam Insert PAC-010,Packaging,0.0
+14,0.0,Pallet Wrap PAC-014,Packaging,0.0
+12,0.0,Stretch Film PAC-012,Packaging,0.0
+11,0.0,Shipping Label PAC-011,Packaging,0.0
+9,0.0,Pallet Wrap PAC-009,Packaging,0.0
+6,0.0,Sensor Module ELE-006,Electronics,0.0
+5,0.0,Relay Switch ELE-005,Electronics,0.0
+4,0.0,Display Panel ELE-004,Electronics,0.0
+1,0.0,Sensor Module ELE-001,Electronics,0.0
+30,0.0,Gear Set IND-030,Industrial Parts,0.0
+28,0.0,Bearing Assembly IND-028,Industrial Parts,0.0
+27,0.0,Coupling IND-027,Industrial Parts,0.0
+26,0.0,Drive Belt IND-026,Industrial Parts,0.0
+19,0.0,Polymer Resin RAW-019,Raw Materials,0.0
+20,0.0,Glass Pane RAW-020,Raw Materials,0.0
+21,0.0,Steel Coil RAW-021,Raw Materials,0.0
+22,0.0,Aluminum Sheet RAW-022,Raw Materials,0.0
+18,0.0,Copper Wire RAW-018,Raw Materials,0.0
+38,0.0,Binder Pack OFF-038,Office Supplies,0.0
+36,0.0,Printer Toner OFF-036,Office Supplies,0.0
+40,0.0,Adhesive Drum CHE-040,Chemicals,0.0
+42,0.0,Solvent CHE-042,Chemicals,0.0
+37,0.0,Paper Ream OFF-037,Office Supplies,0.0
+33,0.0,Binder Pack OFF-033,Office Supplies,0.0
+31,0.0,Printer Toner OFF-031,Office Supplies,0.0
+45,0.0,Adhesive Drum CHE-045,Chemicals,0.0
+43,0.0,Coating Compound CHE-043,Chemicals,0.0
+41,0.0,Lubricant CHE-041,Chemicals,0.0
+47,0.0,Cotton Bolt TEX-047,Textiles,0.0
+51,0.0,Felt Pad TEX-051,Textiles,0.0
+48,0.0,Nylon Roll TEX-048,Textiles,0.0
+49,0.0,Canvas Sheet TEX-049,Textiles,0.0
+50,0.0,Polyester Yarn TEX-050,Textiles,0.0
+54,0.0,Canvas Sheet TEX-054,Textiles,0.0
+53,0.0,Nylon Roll TEX-053,Textiles,0.0
+52,0.0,Cotton Bolt TEX-052,Textiles,0.0
+56,0.0,Anchor Kit HAR-056,Hardware,0.0
+58,0.0,Fastener Pack HAR-058,Hardware,0.0
+57,0.0,Bracket HAR-057,Hardware,0.0
+60,0.0,Hex Bolt Set HAR-060,Hardware,0.0
+61,0.0,Anchor Kit HAR-061,Hardware,0.0
