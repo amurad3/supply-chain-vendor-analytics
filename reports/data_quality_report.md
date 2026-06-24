@@ -1,6 +1,6 @@
 # Data Quality Report
 
-_Generated: 2026-06-24 12:47_
+_Generated: 2026-06-24 13:05_
 
 This report documents every cleaning and validation action applied when
 transforming the raw source exports into analysis-ready tables.

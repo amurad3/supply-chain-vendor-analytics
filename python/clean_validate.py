@@ -189,9 +189,11 @@ def clean_lines() -> pd.DataFrame:
     df["order_quantity"] = pd.to_numeric(df["order_quantity"], errors="coerce")
     df["unit_cost"] = df["unit_cost"].map(parse_money)
 
-    # received / defective may be blank for open orders.
-    df["received_quantity"] = pd.to_numeric(df["received_quantity"], errors="coerce")
-    df["defective_quantity"] = pd.to_numeric(df["defective_quantity"], errors="coerce")
+    # received / defective may be blank for open orders. Use pandas nullable
+    # Int64 so whole numbers serialize as "229" (not "229.0") while open orders
+    # stay blank -- otherwise the INTEGER columns fail to COPY into PostgreSQL.
+    df["received_quantity"] = pd.to_numeric(df["received_quantity"], errors="coerce").astype("Int64")
+    df["defective_quantity"] = pd.to_numeric(df["defective_quantity"], errors="coerce").astype("Int64")
 
     # Negative order quantities are data-entry sign errors -> take absolute value.
     neg = df["order_quantity"] < 0
