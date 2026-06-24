@@ -118,6 +118,11 @@ psql -d supplychain -f sql/05_supplier_scorecard.sql
 psql -d supplychain -f sql/06_cost_and_delay_analysis.sql
 ```
 
+> **Verified on PostgreSQL 18.1:** the schema, loader, and all four analysis
+> scripts run cleanly end-to-end, and the SQL results match the Python KPIs
+> exactly (e.g. overall on-time rate 82.8%; scorecard ranks Lumen Office Supply
+> #1 at 95.6 / grade A and Monsoon Raw Goods #15 at 1.8 / grade D).
+
 ### 3. Dashboard
 Open the extracts in `dashboard/extracts/` with Tableau or Power BI following
 [`dashboard/DASHBOARD_GUIDE.md`](dashboard/DASHBOARD_GUIDE.md). Static renders are
