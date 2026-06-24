@@ -1,0 +1,41 @@
+{
+  "suppliers": {
+    "names_standardized": 10,
+    "country_codes_normalized": 6,
+    "rows_in": 15,
+    "rows_out": 15
+  },
+  "categories": {
+    "rows_out": 8
+  },
+  "products": {
+    "nonpositive_standard_cost": 0,
+    "rows_out": 62,
+    "orphan_category_fk_dropped": 0
+  },
+  "supplier_products": {
+    "rows_out": 120,
+    "orphan_fk_dropped": 0
+  },
+  "purchase_orders": {
+    "exact_duplicates_removed": 12,
+    "missing_freight_costs": 57,
+    "actual_before_order_nullified": 0,
+    "rows_out": 1800,
+    "orphan_supplier_fk_dropped": 0
+  },
+  "purchase_order_lines": {
+    "exact_duplicates_removed": 0,
+    "negative_quantities_corrected": 10,
+    "rows_out": 4427,
+    "orphan_fk_dropped": 0
+  },
+  "inventory_snapshots": {
+    "rows_out": 7812,
+    "orphan_product_fk_dropped": 0
+  },
+  "sales": {
+    "rows_out": 7812,
+    "orphan_product_fk_dropped": 0
+  }
+}

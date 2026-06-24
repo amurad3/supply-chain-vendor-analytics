@@ -1,0 +1,63 @@
+product_id,product_name,category_id,unit_of_measure,standard_cost,weight_kg
+1,Sensor Module ELE-001,1,BOX,99.36,21.49
+2,Control Board ELE-002,1,ROLL,154.93,2.54
+3,Power Unit ELE-003,1,EA,214.76,19.08
+4,Display Panel ELE-004,1,CASE,174.0,3.38
+5,Relay Switch ELE-005,1,KG,101.83,9.4
+6,Sensor Module ELE-006,1,BOX,204.25,16.17
+7,Control Board ELE-007,1,ROLL,181.89,11.2
+8,Corrugated Box PAC-008,2,ROLL,53.86,13.95
+9,Pallet Wrap PAC-009,2,EA,18.72,20.73
+10,Foam Insert PAC-010,2,CASE,140.81,19.0
+11,Shipping Label PAC-011,2,KG,81.22,24.27
+12,Stretch Film PAC-012,2,BOX,197.02,19.5
+13,Corrugated Box PAC-013,2,ROLL,46.85,11.77
+14,Pallet Wrap PAC-014,2,EA,14.42,4.03
+15,Foam Insert PAC-015,2,CASE,151.86,18.67
+16,Steel Coil RAW-016,3,BOX,75.05,9.39
+17,Aluminum Sheet RAW-017,3,ROLL,105.95,4.9
+18,Copper Wire RAW-018,3,EA,32.93,12.0
+19,Polymer Resin RAW-019,3,CASE,53.79,16.81
+20,Glass Pane RAW-020,3,KG,98.99,20.85
+21,Steel Coil RAW-021,3,BOX,155.56,7.95
+22,Aluminum Sheet RAW-022,3,ROLL,183.94,20.16
+23,Bearing Assembly IND-023,4,ROLL,88.31,7.35
+24,Hydraulic Valve IND-024,4,EA,151.74,3.67
+25,Gear Set IND-025,4,CASE,47.98,0.38
+26,Drive Belt IND-026,4,KG,174.19,16.69
+27,Coupling IND-027,4,BOX,156.61,19.56
+28,Bearing Assembly IND-028,4,ROLL,103.67,14.3
+29,Hydraulic Valve IND-029,4,EA,35.06,3.04
+30,Gear Set IND-030,4,CASE,148.71,11.88
+31,Printer Toner OFF-031,5,BOX,169.47,15.94
+32,Paper Ream OFF-032,5,ROLL,124.02,14.07
+33,Binder Pack OFF-033,5,EA,70.35,0.96
+34,Pen Box OFF-034,5,CASE,98.89,5.52
+35,Desk Organizer OFF-035,5,KG,92.83,21.36
+36,Printer Toner OFF-036,5,BOX,55.3,1.65
+37,Paper Ream OFF-037,5,ROLL,65.5,7.48
+38,Binder Pack OFF-038,5,EA,147.31,14.01
+39,Cleaning Agent CHE-039,6,KG,173.54,16.67
+40,Adhesive Drum CHE-040,6,BOX,92.37,20.39
+41,Lubricant CHE-041,6,ROLL,40.9,0.76
+42,Solvent CHE-042,6,EA,24.36,18.11
+43,Coating Compound CHE-043,6,CASE,104.3,4.2
+44,Cleaning Agent CHE-044,6,KG,112.72,3.98
+45,Adhesive Drum CHE-045,6,BOX,154.71,11.26
+46,Lubricant CHE-046,6,ROLL,86.92,7.68
+47,Cotton Bolt TEX-047,7,CASE,82.79,2.37
+48,Nylon Roll TEX-048,7,KG,30.37,24.06
+49,Canvas Sheet TEX-049,7,BOX,200.34,17.55
+50,Polyester Yarn TEX-050,7,ROLL,62.16,24.24
+51,Felt Pad TEX-051,7,EA,172.43,17.98
+52,Cotton Bolt TEX-052,7,CASE,101.61,6.95
+53,Nylon Roll TEX-053,7,KG,25.72,22.58
+54,Canvas Sheet TEX-054,7,BOX,102.99,5.22
+55,Hex Bolt Set HAR-055,8,EA,70.78,14.56
+56,Anchor Kit HAR-056,8,CASE,43.01,21.44
+57,Bracket HAR-057,8,KG,168.08,18.04
+58,Fastener Pack HAR-058,8,BOX,97.9,15.76
+59,Hinge Set HAR-059,8,ROLL,130.58,16.32
+60,Hex Bolt Set HAR-060,8,EA,23.16,10.51
+61,Anchor Kit HAR-061,8,CASE,13.95,12.45
+62,Bracket HAR-062,8,KG,75.92,3.78
