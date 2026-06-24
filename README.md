@@ -135,14 +135,3 @@ pipeline is reproducible. Each supplier is given a latent performance profile, s
 the KPIs, rankings, and recommendations reflect real, internally-consistent
 patterns rather than noise. The schema and analysis would apply unchanged to a
 real ERP extract.
-
----
-
-### Resume summary
-
-> **Supply Chain and Vendor Performance Analytics** — *SQL, PostgreSQL, Python, Tableau, Excel*
->
-> - Designed a relational PostgreSQL database combining purchase orders, supplier performance, freight costs, inventory, and delivery records across multiple business tables.
-> - Developed SQL queries using CTEs, window functions, joins, and conditional aggregations to measure lead time, on-time delivery, purchase price variance, defect rates, and inventory turnover.
-> - Built an interactive Tableau supplier scorecard identifying cost increases, delivery bottlenecks, and underperforming vendors.
-> - Presented sourcing and inventory recommendations through an executive summary supported by quantified operational findings.
